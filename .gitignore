@@ -1,0 +1,13 @@
+# Gizli anahtarlar — asla commit etme
+.env
+
+# Python sanal ortamı
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Log dosyaları
+*.log

@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Sanal ortamı otomatik aktive edip coach.py'yi çalıştırır.
+# Kullanım: ./coach --kilo 78.5
+
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+VENV="$SCRIPT_DIR/.venv"
+
+if [ ! -d "$VENV" ]; then
+    echo "[HATA] .venv bulunamadı. Önce kurulumu tamamlayın:"
+    echo "       bash setup.sh"
+    exit 1
+fi
+
+source "$VENV/bin/activate"
+python "$SCRIPT_DIR/coach.py" "$@"
